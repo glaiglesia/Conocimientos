@@ -1,5 +1,7 @@
 # 🗄️ Bases de Datos (1º DAW)
 
+<img width="665" height="400" alt="bases-de-datos" src="https://github.com/user-attachments/assets/6256d23c-7189-43ed-b0ea-59c3b17a3a52" />
+
 En esta carpeta guardo todos mis apuntes, resúmenes en Markdown, esquemas y ejercicios prácticos de SQL y diseño de bases de datos.
 
 ## 📚 Índice de contenidos
