@@ -6,7 +6,7 @@ En esta carpeta guardo todos mis apuntes, resúmenes en Markdown, esquemas y eje
 
 | Unidad | Tema | Apuntes / Resumen | Ejercicios |
 | :--- | :--- | :--- | :--- |
-| **UD 1** | Sistemas de almacenamiento | [Ver resumen](./BBDD_UD01_Sistemas_de_almacenamiento.pdf) | *Pendiente* |
+| **UD 1** | Sistemas de almacenamiento | [Ver resumen](./UD01-Sistemas de almacenamiento.pdf) | *Pendiente* |
 | **UD 2** | Modelo Entidad-Relación | *Próximamente* | *Próximamente* |
 | **UD 3** | Modelo Relacional y Normalización | *Próximamente* | *Próximamente* |
 | **UD 4** | Consultas SQL (DML) | *Próximamente* | *Próximamente* |
