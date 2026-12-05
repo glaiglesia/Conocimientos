@@ -5,7 +5,7 @@ Bienvenido a mi repositorio personal de estudio. Aquí recopilo mis apuntes, res
 ## 📂 Ciclos Formativos
 
 * **[DAW - Desarrollo de Aplicaciones Web](./daw/)** *(En curso)*
-  * [Bases de Datos](./daw/bases-de-datos/)
+  * [Bases de Datos](./daw/BBDD/)
   * [Programación](./daw/programacion/)
   * [Lenguajes de Marcas](./daw/lenguajes-de-marcas/)
   * [Sistemas Informáticos](./daw/sistemas-informaticos/)
